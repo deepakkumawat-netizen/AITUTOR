@@ -157,7 +157,7 @@ async def analyze_image(file: UploadFile = File(...)):
 
     try:
         response = client.chat.completions.create(
-            model="meta-llama/llama-4-scout-17b-16e-instruct",
+            model="qwen/qwen3.8-27b",
             messages=[{
                 "role": "user",
                 "content": [
@@ -281,7 +281,7 @@ async def chat(req: ChatRequest):
 
     try:
         response = client.chat.completions.create(
-            model="llama-3.3-70b-versatile",
+            model="openai/gpt-oss-120b",
             messages=messages,
             max_tokens=1200,
             temperature=0.7,
